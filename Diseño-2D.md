@@ -1,4 +1,5 @@
 27 de Octubre, 2021
+
 Esta es una primera aproximación del diseño 2D. Tenemos pensado hacerlo con cartón, para ello hemos diseñado los recortables:
 · Bota:
 ![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/dise%C3%B1o_2D/patas.png)
