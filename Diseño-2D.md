@@ -1,4 +1,4 @@
-##27 de Octubre, 2021  
+## 27 de Octubre, 2021  
   
 Esta es una primera aproximación del diseño 2D. Tenemos pensado hacerlo con cartón, para ello hemos diseñado los recortables:  
 · Bota:  
