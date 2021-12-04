@@ -66,7 +66,7 @@
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/zumbador_freecad.png" width="800">
 </p>
   
-### sensores
+### Sensores
 1. Pulsador  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pulsador_freecad.png" width="800">
