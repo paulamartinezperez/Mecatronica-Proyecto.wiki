@@ -8,7 +8,7 @@ El chasis lo hemos impreso en 3D (PONER MATERIAL). Dentro del chasis se encuentr
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motores.jpeg" width="400">
 </p>  
 
-La rueda loca está sujeta al chasis con 8 tornillos roscados de 8mm de largo, diámetro 3mm y paso de rosca 0.5mm. Los tornillos encajan de dos en dos, uno por cada lado del chasis a través de tuercas M3 (paso de rosca 0.5mm) de 8mm.  PONER FOTO DE COMO QUEDAN EN EL CHASIS
+La rueda loca (360 GDL)está sujeta al chasis con 8 tornillos roscados de 8mm de largo, diámetro 3mm y paso de rosca 0.5mm. Los tornillos encajan de dos en dos, uno por cada lado del chasis a través de tuercas M3 (paso de rosca 0.5mm) de 8mm.  PONER FOTO DE COMO QUEDAN EN EL CHASIS
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/rueda_loca.jpeg" width="400">
 </p>  
