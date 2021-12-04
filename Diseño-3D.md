@@ -37,50 +37,50 @@
   
 ## Software
 ### Computador
-[1. Arduino Uno]()
+#### [1. Arduino Uno]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/arduino_freecad.png" width="800">
 </p>
   
 ### Fuente de energia 
-[1. Pila 9V]()
+#### [1. Pila 9V]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pila_Freecad.png" width="800">
 </p>
   
-2. Conector de alimentación DC (Corriente continua)  
+#### 2. Conector de alimentación DC (Corriente continua)  
   
 ### Actuadores
-[1. Motor corriente continua]()
+#### [1. Motor corriente continua]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor_freecad.png" width="800">
 </p>
   
-[2. Leds]()
+#### [2. Leds]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/led_freecad.png" width="800">
 </p>
   
-[3. Zumbador]()
+#### [3. Zumbador]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/zumbador_freecad.png" width="800">
 </p>
   
 ### Sensores
-[1. Pulsador]()
+#### [1. Pulsador]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pulsador_freecad.png" width="800">
 </p>
   
 ### Otros 
-1. Cables 
-2. Transistor 
+#### 1. Cables 
+#### 2. Transistor 
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/transistor_freecad.png" width="800">
 </p>
   
-3. Resistencias
-4. Protoboard  
+#### 3. Resistencias
+#### 4. Protoboard  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/protoboard_freecad.png" width="800">
 </p>
