@@ -1,5 +1,5 @@
 # DISEÑOS 3D 
-## hardware
+## Hardware
 ### 1. Ruedas motores  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas_freecad.png" width="800">
@@ -35,23 +35,55 @@
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tornillos_peque%C3%B1os_freecad.png" width="800">
 </p>
   
-## software
-### computador
-1. Arduino Uno
-### fuente de energia 
-1. Pila 9V
-2. Conector de alimentación DC (Corriente continua)
-### actuadores
+## Software
+### Computador
+1. Arduino Uno  
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/arduino_freecad.png" width="800">
+</p>
+  
+### Fuente de energia 
+1. Pila 9V  
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pila_Freecad.png" width="800">
+</p>
+  
+2. Conector de alimentación DC (Corriente continua)  
+  
+### Actuadores
 1. Motor corriente continua 
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor_freecad.png" width="800">
+</p>
+  
 2. Leds 
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/led_freecad.png" width="800">
+</p>
+  
 3. Zumbador
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/zumbador_freecad.png" width="800">
+</p>
+  
 ### sensores
-1. Pulsador
+1. Pulsador  
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pulsador_freecad.png" width="800">
+</p>
+  
 ### Otros 
 1. Cables 
 2. Transistor 
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/transistor_freecad.png" width="800">
+</p>
+  
 3. Resistencias
-4. Protoboard
+4. Protoboard  
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/protoboard_freecad.png" width="800">
+</p>
 
 ## Resultado Final
 
