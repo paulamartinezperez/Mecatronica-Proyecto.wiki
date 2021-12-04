@@ -1,8 +1,20 @@
 Como ya habíamos comentado antes, nuestro robot es un vehículo móvil terrestre, y como tal, dispone de efectores para la locomoción, más concretamente 2 ruedas tradicionales y una rueda loca. Todas ellas están hechas de plástico, no sabemos con exactitud de qué tipo de plástico están hechas pues ya disponíamos de ellas antes de comenzar con el proyecto y no nos ha hecho falta imprimirlas.  
-![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas.jpeg "Title" {width=40px height=400px})
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas.jpeg" width="400">
+</p>
 
-El chasis lo hemos impreso en 3D (PONER MATERIAL). Dentro del chasis se encuentran dos motores de corriente continua sujetos con 4 tornillos roscados (2 por cada motor) de 30mm de largo, diámetro de 3mm y con paso de rosca de 0.5mm. PONER FOTO DE LOS MOTORES MONTADOS DENTRO DEL CHASIS!!  
-![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motores.jpeg)
+El chasis lo hemos impreso en 3D (PONER MATERIAL). Dentro del chasis se encuentran dos motores de corriente continua sujetos con 4 tornillos roscados (2 por cada motor) de 30mm de largo, diámetro de 3mm y con paso de rosca de 0.5mm (M3). PONER FOTO DE LOS MOTORES MONTADOS DENTRO DEL CHASIS!!  
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motores.jpeg" width="400">
+</p>  
+
+La rueda loca está sujeta al chasis con 8 tornillos roscados de 8mm de largo, diámetro 3mm y paso de rosca 0.5mm. Los tornillos encajan de dos en dos, uno por cada lado del chasis a través de tuercas M3 (paso de rosca 0.5mm) de 8mm.  PONER FOTO DE COMO QUEDAN EN EL CHASIS
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/rueda_loca.jpeg" width="400">
+</p>  
 
 Las piezas que sujetan los motores al chasis con los tornillos también disponíamos de ellas con anterioridad, también de los motores por lo que las ruedas encajan a la perfección en estos.  
-![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg)
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg" width="400">
+</p>
+
