@@ -1,5 +1,5 @@
 Como ya habíamos comentado antes, nuestro robot es un vehículo móvil terrestre, y como tal, dispone de efectores para la locomoción, más concretamente 2 ruedas tradicionales y una rueda loca. Todas ellas están hechas de plástico, no sabemos con exactitud de qué tipo de plástico están hechas pues ya disponíamos de ellas antes de comenzar con el proyecto y no nos ha hecho falta imprimirlas.  
-![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas.jpeg)
+![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas.jpeg "Title" {width=40px height=400px})
 
 El chasis lo hemos impreso en 3D (PONER MATERIAL). Dentro del chasis se encuentran dos motores de corriente continua sujetos con 4 tornillos roscados (2 por cada motor) de 30mm de largo, diámetro de 3mm y con paso de rosca de 0.5mm. PONER FOTO DE LOS MOTORES MONTADOS DENTRO DEL CHASIS!!  
 ![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motores.jpeg)
