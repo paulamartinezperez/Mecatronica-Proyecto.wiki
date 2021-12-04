@@ -10,40 +10,40 @@
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/rueda_loca_Freecad.png" width="800">
 </p>  
 
-### [3. Chásis]()
+### [3. Chásis](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_chasis.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/chasis_freecad.png" width="800">
 </p>  
 
-### [4. pieza unión chasis con motores]
+### [4. Pieza unión chásis con motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_pieza_union.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pieza_union_freecad.png" width="800">
 </p>
   
-### [5. Tornillos pieza unión chasis con motores]()
+### [5. Tornillos pieza unión chasis con motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_tornillos_pieza_union.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tornillos_pieza_union_freecad.png" width="800">
 </p>
   
-### [6. Rosca unión chasis con motores]()
+### [6. Rosca unión chasis con motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_harware_rosca_pieza_union.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/rosca_freecad.png" width="800">
 </p>
   
-### [7. Tornillos pequeños rueda loca ]()
+### [7. Tornillos pequeños rueda loca ](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_tornillos_rueda_loca.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tornillos_peque%C3%B1os_freecad.png" width="800">
 </p>
   
 ## Software
 ### Computador
-#### [1. Arduino Uno]()
+#### [1. Arduino Uno](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_arduino.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/arduino_freecad.png" width="800">
 </p>
   
 ### Fuente de energia 
-#### [1. Pila 9V]()
+#### [1. Pila 9V](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_pila_9V.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pila_Freecad.png" width="800">
 </p>
@@ -51,40 +51,40 @@
 #### 2. Conector de alimentación DC (Corriente continua)  
   
 ### Actuadores
-#### [1. Motor corriente continua]()
+#### [1. Motor corriente continua](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_motor_corriente_continua.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor_freecad.png" width="800">
 </p>
   
-#### [2. Leds]()
+#### [2. Leds](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_leds.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/led_freecad.png" width="800">
 </p>
   
-#### [3. Zumbador]()
+#### [3. Zumbador](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_zumbador.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/zumbador_freecad.png" width="800">
 </p>
   
 ### Sensores
-#### [1. Pulsador]()
+#### [1. Pulsador](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_software_pulsador.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pulsador_freecad.png" width="800">
 </p>
   
 ### Otros 
 #### 1. Cables 
-#### 2. Transistor 
+#### [2. Transistor]()
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/transistor_freecad.png" width="800">
 </p>
   
 #### 3. Resistencias
-#### 4. Protoboard  
+#### [4. Protoboard](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Software/FreeCad_sotfware_protoboard.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/protoboard_freecad.png" width="800">
 </p>
 
-## Resultado Final
+## [Resultado Final]()
 
 
