@@ -23,4 +23,4 @@ Las piezas que sujetan los motores al chasis con los tornillos también disponí
 </p>
 
 **TODO**  
-Hablar sobre el pulsador y los actuadores
+Hablar sobre el pulsador y los actuadores (S5)
