@@ -3,4 +3,4 @@ Como ya habíamos comentado antes, nuestro robot es un vehículo móvil terrestr
 Montado sobre las ruedas está el chasis el cual hemos impreso en 3D (PONER MATERIAL). Dentro del chasis se encuentran dos motores de corriente continua sujetos con 4 tornillos roscados (2 por cada motor) de 30mm de largo, diámetro de 3mm y con paso de rosca de 0.5mm. PONER FOTO DE LOS MOTORES MONTADOS DENTRO DEL CHASIS!!  
 
 Las piezas que sujetan los motores al chasis con los tornillos también disponíamos de ellas con anterioridad. También disponíamos de los motores por lo que las ruedas encajan a la perfección en estos, lo cual facilita mucho la rotación de estas.  
-![https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg]
+![](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg)
