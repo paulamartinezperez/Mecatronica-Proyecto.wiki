@@ -18,3 +18,5 @@ Las piezas que sujetan los motores al chasis con los tornillos también disponí
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg" width="400">
 </p>
 
+**TODO**  
+Hablar sobre el pulsador y los actuadores
