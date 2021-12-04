@@ -1,6 +1,6 @@
 Hola!   
 Somos María y Paula, alumnas de ETSIT (Urjc).  
-Bienvenidos a nuestro repo de la asignatura de mecatronica, en el vamos a ir subiendo los avances de nuestro proyecto final que consiste en crear desde 0 un robot educativo.   
+Bienvenidos a nuestro repo de la asignatura de Mecatrónica, en el vamos a ir subiendo los avances de nuestro proyecto final que consiste en crear desde 0 un robot educativo.   
 Esperemos que disfrutéis tanto como nosotras con el proceso.   
 
 En primer lugar vamos a presentaros de forma general nuestro robot, como ya sabemos, en robótica existen dos grandes áreas, manipulación y locomoción, nuestro robot es del segundo tipo, es decir, tiene la facultad de desplazarse de un lugar a otro, es un robot móvil. Dentro de esta área, se pueden clasificar en función del medio en el que operan, evidentemente, este es un vehículo terrestre. 
