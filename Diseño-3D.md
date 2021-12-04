@@ -5,7 +5,8 @@
 3. Chasis 
 4. pieza unión chasis con motores
 5. Tornillos pieza unión chasis con motores 
-6. Tornillos pequeños rueda loca 
+6. Rosca unión chasis con motores
+7. Tornillos pequeños rueda loca 
 
 ## software
 ### computador
