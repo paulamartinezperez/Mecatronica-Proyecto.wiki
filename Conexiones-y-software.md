@@ -7,5 +7,6 @@ Nuestro robot cuenta con una placa Arduino Uno R3 que necesita una fuente de ali
 **Motor:** actuador analógico que puede adoptar valores de 0 a 255 pwm. Los motores necesitan de un transistor el cual tiene 3 pines, el emisor va conectado al motor y al led, el pin base va a una resistencia de 330Ω conectada al pin 12 o 13 y, el pin colector va conectado a la alimentación. La otra conexión que le llega al motor es la de tierra.  
   
 **Led:** actuador digital que depende del estado del motor, van en el mismo thread, por lo que cuando estos estén en funcionamiento, los leds estarán encendidos y, apagados en caso contrario. Un led va conectado por una parte a tierra y, por la otra, en serie al motor. 
-
+  
+Para hacer el código de la placa arduino, hemos necesitado de threads para un funcionamiento de forma paralela, de otra forma (secuencial), los botones podrían no tener efecto en la actuación de los motores, el programa puede estar leyendo otras entradas o ejecutando otras partes del código cuando pulsamos el botón, entonces el estado no cambiaría. De esta forma, con threads, el programa está atento a las dos lecturas de los botones y a la vez puede enviar ordenes a los motores.
 PONER IMAGENES TINKERCAD DE CADA ELEMENTO
