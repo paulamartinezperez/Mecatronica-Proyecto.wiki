@@ -37,3 +37,10 @@ El **[pulsador](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/montaje_pulsador.jpg" width="400">
 </p> 
+  
+<p align="left"> 
+<img src="hhttps://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/robot.jpeg" width="400">
+</p> <p align="right"> 
+<img src="(https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/robot2.jpeg" width="400">
+</p>  
+
