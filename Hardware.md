@@ -23,5 +23,7 @@ Las [piezas](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dis
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/motor-rueda.jpeg" width="400">
 </p>
 
-**TODO**  
-Hablar sobre el pulsador y los actuadores (S5)
+El botón es nuestro único sensor, es un sensor mecánico y binario, el estado puede ser pulsado/no pulsado. El principio de funcionamiento del botón es el contacto entre dos partes conductoras. Los electrones pasan de una parte a otra cuando se aplica un campo eléctrico siempre y cuando las partes estén en conexión.   
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pulsador_muelle.png" width="400">
+</p>
