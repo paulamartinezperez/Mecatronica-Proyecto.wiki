@@ -19,5 +19,7 @@ Para hacer el código de la placa [arduino](https://github.com/paulamartinezpere
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tinkercad_programa.png" width="700">
 </p>  
-[![Watch the video](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/TINKERCAD.mp4)
 
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/TINKERCAD.gif" width="700">
+</p> 
