@@ -7,7 +7,7 @@
 
 Nuestro robot cuenta con una [placa Arduino Uno R3](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-arduino-uno) que necesita una [fuente de alimentación externa](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pila-9v) de 9V. Gracias a esta placa que cuenta con entradas y salidas tanto digitales como analógicas, hemos podido conectar los sensores y actuadores necesarios para el funcionamiento de nuestro [robot](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#resultado-final).
   
-[**Pulsador:**](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pulsador) este sensor puede adoptar dos valores (digital), 0 y 1. El comportamiento del robot y de los leds dependen de este botón. Este sensor va conectado por un lado a una resistencia de 220Ω, la cual va por una parte al pin 2 y por otra parte a la tierra. La otra parte del botón va conectada a la alimentación de 5V.  
+[**Pulsador:**](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pulsador) este sensor puede adoptar dos valores (digital), 0 y 1. El comportamiento del robot y de los leds dependen de este botón. Este sensor va conectado por un lado a una resistencia de 220Ω, la cual va por una parte al pin 11 y por otra parte a la tierra. La otra parte del botón va conectada a la alimentación de 5V.  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/esquema_boton.PNG" width="500">
 </p> 
