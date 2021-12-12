@@ -2,6 +2,10 @@
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/2.png" width="800">
 </p>  
+  
+  
+  
+
 ## Hardware
 ### [1. Ruedas motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_rueda_motores.FCStd)
 <p align="center"> 
