@@ -1,4 +1,3 @@
-# DISEÑOS 3D 
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/2.png" width="800">
 </p>  
