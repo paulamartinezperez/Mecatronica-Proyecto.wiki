@@ -1,3 +1,6 @@
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/1.png" width="800">
+</p>  
 Hola!   
 Somos María y Paula, alumnas de ETSIT (Urjc).  
 Bienvenidos a nuestro repo de la asignatura de Mecatrónica, en el vamos a ir subiendo los avances de nuestro proyecto final que consiste en crear desde 0 un robot educativo.   
