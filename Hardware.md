@@ -1,3 +1,10 @@
+<p align="center"> 
+<img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/Rosa%20Blanco%20Cosm%C3%A9ticos%20Belleza%20Pinceladas%20Portada%20de%20Facebook.png" width="800">
+</p>  
+  
+  
+  
+
 Como ya habíamos comentado antes, nuestro robot es un **vehículo móvil terrestre**, y como tal, dispone de **efectores** para la locomoción, más concretamente **2 [ruedas](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-ruedas-motores) estándares de tracción y una [rueda loca](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#2-rueda-loca)**. Todas ellas están hechas de plástico, no sabemos con exactitud de qué tipo de plástico están hechas pues ya disponíamos de ellas antes de comenzar con el proyecto y no nos ha hecho falta imprimirlas. Según esto, deducimos que es un **robot estáticamente estable**, aunque no tenga alimentación, no se cae.
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/ruedas.jpeg" width="400">
