@@ -25,8 +25,10 @@ Nuestro robot cuenta con una [placa Arduino Uno R3](https://github.com/paulamart
 Para hacer el código de la placa [arduino](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-arduino-uno), hemos necesitado de threads para un funcionamiento de forma paralela, de otra forma (secuencial), el [botón](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pulsador) podrían no tener efecto en la actuación de los [motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-motor-corriente-continua) o de los [leds](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#2-leds), el programa puede estar leyendo otras entradas o ejecutando otras partes del código cuando pulsamos el [botón](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pulsador), entonces el estado no cambiaría. De esta forma, con threads, el programa está atento a la lectura del [botón](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-pulsador) y a la vez puede enviar ordenes a los [motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-motor-corriente-continua) y a los [leds](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#2-leds).  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tinkercad_programa.png" width="700">
-</p>  
-Para probar el circuito en tinkercad pincha [aqui](https://www.tinkercad.com/things/f5TfxDtj9QL-mecatronica/editel?sharecode=VNtypwXYsZyICn77l3RfyBeHA-8zi4g4s2Nj291muSU)   
+</p>   
+
+Para probar el circuito en tinkercad pincha [aqui](https://www.tinkercad.com/things/f5TfxDtj9QL-mecatronica/editel?sharecode=VNtypwXYsZyICn77l3RfyBeHA-8zi4g4s2Nj291muSU) 
+     
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/TINKERCAD.gif" width="700">
 </p> 
