@@ -26,7 +26,7 @@ Para hacer el código de la placa [arduino](https://github.com/paulamartinezpere
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tinkercad_programa.png" width="700">
 </p>  
-
+Para probar el circuito en tinkercad pincha [aqui](https://www.tinkercad.com/things/f5TfxDtj9QL-mecatronica/editel?sharecode=VNtypwXYsZyICn77l3RfyBeHA-8zi4g4s2Nj291muSU)   
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/TINKERCAD.gif" width="700">
 </p> 
