@@ -12,7 +12,7 @@ Nuestro robot cuenta con una [placa Arduino Uno R3](https://github.com/paulamart
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/esquema_boton.PNG" width="500">
 </p> 
   
-[**Motor:**](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-motor-corriente-continua) actuador analógico que puede adoptar valores de 0 a 255 pwm. Los motores necesitan de un [transistor](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#2-transistor) el cual tiene 3 pines, el emisor va conectado al motor y al led, el pin base va a una resistencia de 330Ω conectada al pin 12 o 13 y, el pin colector va conectado a la alimentación. La otra conexión que le llega al motor es la de tierra.  
+[**Motor:**](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#1-motor-corriente-continua) actuador analógico que puede adoptar valores de 0 a 255 pwm. Los motores necesitan de un [transistor](https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki/Dise%C3%B1o-3D#2-transistor) que sirve para controlar el fluyo de corriente electrica. Este tiene 3 pines, el emisor va conectado al motor y al led, el pin base va a una resistencia de 330Ω conectada al pin 12 o 13 y, el pin colector va conectado a la alimentación. La otra conexión que le llega al motor es la de tierra.  
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/esquema_motor.PNG" width="500">
 </p>
