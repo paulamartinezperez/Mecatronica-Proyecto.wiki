@@ -4,7 +4,7 @@
   
   
   
-Primero de todo vamos a hacer una dividir los diferentes modelos 3D en tres categorías:  
+Primero de todo vamos a hacer una división de los diferentes modelos 3D en tres categorías:  
 1. **Hardware**. Ruedas, chasis, tornillos...  
 2. **Software**. Motores, resistencias, leds...  
 3. **Resultado final**. Robot completo   
