@@ -20,15 +20,18 @@ Primero de todo vamos a hacer una división de los diferentes modelos 3D en tres
 </p>  
 
 ### [3. Chásis](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_chasis.FCStd)
+Descargar fichero stl [aqui](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/impresion_3d/CAJA_ROBOT-Fusion003.stl)   
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/chasis_freecad.png" width="700">
 </p>  
-
+   
 ### [4. Pieza unión chásis con motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_pieza_union.FCStd)
+Descargar fichero stl [aqui](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/impresion_3d/FreeCad_hardware_pieza_union-Fillet001.stl)   
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/pieza_union_freecad.png" width="700">
 </p>
-  
+    
+   
 ### [5. Tornillos pieza unión chasis con motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_tornillos_pieza_union.FCStd)
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/imagenes/tornillos_pieza_union_freecad.png" width="700">
