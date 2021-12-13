@@ -4,7 +4,10 @@
   
   
   
-
+Primero de todo vamos a hacer una dividir los diferentes modelos 3D en tres categorías:  
+1. **Hardware**. Ruedas, chasis, tornillos...  
+2. **Software**. Motores, resistencias, leds...  
+3. **Resultado final**. Robot completo   
 ## Hardware
 ### [1. Ruedas motores](https://github.com/paulamartinezperez/Mecatronica-Proyecto/blob/main/FreeCad_Hardware/FreeCad_hardware_rueda_motores.FCStd)
 <p align="center"> 
